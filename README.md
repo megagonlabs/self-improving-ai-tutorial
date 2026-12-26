@@ -19,7 +19,7 @@ This tutorial connects foundations in never-ending learning, lifelong and contin
 
 The purpose of evaluation is to determine when a change leads to a genuine, transferable, and durable competence gain—and when it introduces regressions, drift, or merely the appearance of progress.
 
-## Six guiding questions
+## Guiding questions
 
 1. **What should an agent learn?** Knowledge, memories, skills, tools, strategies, workflows, policies, or model parameters.
 2. **From what evidence?** Outcomes, feedback, corrections, environmental observations, tool traces, verification signals, and interactions with other agents.
