@@ -52,11 +52,11 @@ Researchers, graduate students, and practitioners in machine learning, natural l
 
 This repository will host or link to tutorial resources as they are prepared and made available:
 
-- **Program and outline** â€” detailed schedule and learning objectives.
-- **Slides** â€” presentation materials, subject to release permissions.
-- **Reading list** â€” foundational and recent research, with notes on the strength and limitations of the evidence.
-- **Worked examples** â€” illustrative learning mechanisms, evaluations, and design exercises.
-- **Companion material** â€” links to extended textbook-style treatment where available.
+- **Program and outline**: detailed schedule and learning objectives.
+- **Slides**: presentation materials, subject to release permissions.
+- **Reading list**: foundational and recent research, with notes on the strength and limitations of the evidence.
+- **Worked examples**: illustrative learning mechanisms, evaluations, and design exercises.
+- **Companion material**: links to extended textbook-style treatment where available.
 
 Materials and links will be added incrementally; the conference edition will be preserved as a tagged release when finalized.
 
@@ -71,7 +71,7 @@ The discussion also draws on the **Never-Ending Language Learner (NELL)** resear
 
 ## About the instructor
 
-**Estevam Hruschka** is Lab Director and Staff Research Scientist at **Megagon Labs**. His research spans never-ending learning, natural language understanding, knowledge acquisition, agentic AI, and the evaluation of reliable AI systems. He co-led the NELL research program with Tom Mitchell and collaborators at Carnegie Mellon University; their AAAI 2010 paper, *Toward an Architecture for Never-Ending Language Learning*, received the **AAAI 2025 Classic Paper Award**. His experience includes research and leadership roles at Megagon Labs, Amazon, Carnegie Mellon University, and the Federal University of SÃ£o Carlos.
+**Estevam Hruschka** is Lab Director and Staff Research Scientist at **Megagon Labs**. His research spans never-ending learning, natural language understanding, knowledge acquisition, agentic AI, and the evaluation of reliable AI systems. He co-led the NELL research program with Tom Mitchell and collaborators at Carnegie Mellon University; their AAAI 2010 paper, *Toward an Architecture for Never-Ending Language Learning*, received the **AAAI 2025 Classic Paper Award**. His experience includes research and leadership roles at Megagon Labs, Amazon, Carnegie Mellon University, Tsinghua University, the Federal University of Sao Carlos and others.
 
 ## Citation and reuse
 
